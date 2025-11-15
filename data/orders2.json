@@ -1,0 +1,246 @@
+[
+  {
+    "id": "ORD033",
+    "client_id": "CLI003",
+    "order_date": "2025-01-07",
+    "status": "cancelled",
+    "categories": "Books",
+    "amount": 100.00,
+    "payment_method": "cash"
+  },
+  {
+    "id": "ORD034",
+    "client_id": "CLI002",
+    "order_date": "2025-02-14",
+    "status": "completed",
+    "categories": "Clothing, Fashion",
+    "amount": 450.75,
+    "payment_method": "debit_card"
+  },
+  {
+    "id": "ORD035",
+    "client_id": "CLI013",
+    "order_date": "2025-03-22",
+    "status": "completed",
+    "categories": "Electronics, Smartphones",
+    "amount": 899.99,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD036",
+    "client_id": "CLI003",
+    "order_date": "2025-04-18",
+    "status": "pending",
+    "categories": "Home, Garden, Tools",
+    "amount": 234.80,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD037",
+    "client_id": "CLI015",
+    "order_date": "2025-05-29",
+    "status": "completed",
+    "categories": "Music, Instruments",
+    "amount": 567.50,
+    "payment_method": "debit_card"
+  },
+  {
+    "id": "ORD038",
+    "client_id": "CLI016",
+    "order_date": "2025-06-11",
+    "status": "cancelled",
+    "categories": "Pet Supplies, Food",
+    "amount": 67.25,
+    "payment_method": "cash"
+  },
+  {
+    "id": "ORD039",
+    "client_id": "CLI017",
+    "order_date": "2025-07-03",
+    "status": "completed",
+    "categories": "Electronics, Cameras, Photography",
+    "amount": 1899.00,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD040",
+    "client_id": "CLI018",
+    "order_date": "2025-08-19",
+    "status": "pending",
+    "categories": "Jewelry, Watches",
+    "amount": 1234.99,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD041",
+    "client_id": "CLI021",
+    "order_date": "2025-09-26",
+    "status": "completed",
+    "categories": "Books, Business, Finance",
+    "amount": 89.99,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD042",
+    "client_id": "CLI021",
+    "order_date": "2025-10-08",
+    "status": "completed",
+    "categories": "Sports, Bicycles",
+    "amount": 450.00,
+    "payment_method": "debit_card"
+  },
+  {
+    "id": "ORD043",
+    "client_id": "CLI021",
+    "order_date": "2025-11-15",
+    "status": "cancelled",
+    "categories": "Home, Appliances",
+    "amount": 789.50,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD044",
+    "client_id": "CLI022",
+    "order_date": "2025-12-21",
+    "status": "completed",
+    "categories": "Electronics, Tablets",
+    "amount": 599.99,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD045",
+    "client_id": "CLI023",
+    "order_date": "2025-01-28",
+    "status": "pending",
+    "categories": "Clothing, Winter, Jackets",
+    "amount": 345.75,
+    "payment_method": "debit_card"
+  },
+  {
+    "id": "ORD046",
+    "client_id": "CLI024",
+    "order_date": "2025-02-09",
+    "status": "completed",
+    "categories": "Food, Gourmet, Coffee",
+    "amount": 156.30,
+    "payment_method": "cash"
+  },
+  {
+    "id": "ORD047",
+    "client_id": "CLI025",
+    "order_date": "2025-03-17",
+    "status": "completed",
+    "categories": "Electronics, Smart Home, IoT",
+    "amount": 445.60,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD048",
+    "client_id": "CLI026",
+    "order_date": "2025-08-23",
+    "status": "cancelled",
+    "categories": "Toys, Educational, STEM",
+    "amount": 234.99,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD049",
+    "client_id": "CLI027",
+    "order_date": "2025-05-30",
+    "status": "completed",
+    "categories": "Health, Medical, Equipment",
+    "amount": 567.40,
+    "payment_method": "debit_card"
+  },
+  {
+    "id": "ORD050",
+    "client_id": "CLI028",
+    "order_date": "2025-06-14",
+    "status": "pending",
+    "categories": "Books, History, Biography",
+    "amount": 45.50,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD051",
+    "client_id": "CLI039",
+    "order_date": "2025-07-27",
+    "status": "completed",
+    "categories": "Crafts, Hobbies, Materials",
+    "amount": 156.40,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD052",
+    "client_id": "CLI040",
+    "order_date": "2025-08-04",
+    "status": "pending",
+    "categories": "Industrial, Machinery, Parts",
+    "amount": 1234.99,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD053",
+    "client_id": "CLI041",
+    "order_date": "2025-09-12",
+    "status": "completed",
+    "categories": "Photography, Equipment, Lenses",
+    "amount": 789.50,
+    "payment_method": "debit_card"
+  },
+  {
+    "id": "ORD054",
+    "client_id": "CLI042",
+    "order_date": "2025-10-19",
+    "status": "cancelled",
+    "categories": "Fitness, Equipment, Weights",
+    "amount": 445.75,
+    "payment_method": "cash"
+  },
+  {
+    "id": "ORD055",
+    "client_id": "CLI043",
+    "order_date": "2025-11-25",
+    "status": "completed",
+    "categories": "Party, Supplies, Decorations",
+    "amount": 67.80,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD056",
+    "client_id": "CLI044",
+    "order_date": "2025-12-02",
+    "status": "pending",
+    "categories": "Security, Systems, Cameras",
+    "amount": 567.30,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD057",
+    "client_id": "CLI045",
+    "order_date": "2025-01-16",
+    "status": "completed",
+    "categories": "Lighting, Fixtures, LED",
+    "amount": 234.20,
+    "payment_method": "debit_card"
+  },
+  {
+    "id": "ORD058",
+    "client_id": "CLI046",
+    "order_date": "2025-02-24",
+    "status": "completed",
+    "categories": "Storage, Solutions, Organizers",
+    "amount": 89.99,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD059",
+    "client_id": "CLI047",
+    "order_date": "2025-03-31",
+    "status": "pending",
+    "categories": "Renovation, Materials, Tiles",
+    "amount": 456.60,
+    "payment_method": "credit_card"
+  }
+]
+

@@ -1,0 +1,34 @@
+target/
+
+# ide
+.idea/*
+
+!.idea/.gitignore
+!.idea/runConfigurations/
+!.idea/runConfigurations/*.xml
+!.idea/compiler.xml
+!.idea/encodings.xml
+!.idea/jarRepositories*.xml
+!.idea/material_theme_*.xml
+!.idea/misc.xml
+
+.idea/workspace.xml
+.idea/vcs.xml
+.idea/tasks.xml
+.idea/modules.xml
+.idea/shelf/
+
+*.iml
+
+# vscode
+.vscode/
+*.code-workspace
+
+# os
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# logi
+*.log
+

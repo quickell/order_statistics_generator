@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<statistics>
+  <item>
+  <value>credit_card</value>
+  <count>23</count>
+  </item>
+  <item>
+  <value>paypal</value>
+  <count>18</count>
+  </item>
+  <item>
+  <value>debit_card</value>
+  <count>15</count>
+  </item>
+  <item>
+  <value>cash</value>
+  <count>8</count>
+  </item>
+</statistics>

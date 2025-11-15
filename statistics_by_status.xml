@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<statistics>
+  <item>
+  <value>completed</value>
+  <count>37</count>
+  </item>
+  <item>
+  <value>pending</value>
+  <count>17</count>
+  </item>
+  <item>
+  <value>cancelled</value>
+  <count>10</count>
+  </item>
+</statistics>

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ORD060",
+    "client_id": "CLI048",
+    "order_date": "2025-01-18",
+    "status": "completed",
+    "categories": "Luxury, Watches, Swiss",
+    "amount": 3250.00,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD061",
+    "client_id": "CLI049",
+    "order_date": "2025-02-27",
+    "status": "pending",
+    "categories": "Real Estate, Services, Consulting",
+    "amount": 2980.50,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD062",
+    "client_id": "CLI050",
+    "order_date": "2025-03-15",
+    "status": "completed",
+    "categories": "Professional, Equipment, Medical",
+    "amount": 3120.75,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD063",
+    "client_id": "CLI051",
+    "order_date": "2025-04-28",
+    "status": "completed",
+    "categories": "Industrial, Machinery, Heavy",
+    "amount": 3450.99,
+    "payment_method": "debit_card"
+  },
+  {
+    "id": "ORD064",
+    "client_id": "CLI052",
+    "order_date": "2025-05-11",
+    "status": "pending",
+    "categories": "Premium, Electronics, Professional",
+    "amount": 2890.25,
+    "payment_method": "credit_card"
+  },
+  {
+    "id": "ORD065",
+    "client_id": "CLI053",
+    "order_date": "2025-06-24",
+    "status": "completed",
+    "categories": "Business, Software, Enterprise",
+    "amount": 3100.00,
+    "payment_method": "paypal"
+  },
+  {
+    "id": "ORD066",
+    "client_id": "CLI054",
+    "order_date": "2025-02-27",
+    "status": "cancelled",
+    "categories": "Luxury, Vehicles, Accessories",
+    "amount": 3320.80,
+    "payment_method": "credit_card"
+  }
+]
+
