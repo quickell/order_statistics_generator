@@ -1,0 +1,11 @@
+fix: implement streaming JSON parsing and improve error handling
+
+- Replace file loading with streaming parser using MappingIterator
+- Add input validation for attributes and thread count
+- Add order validation (ID required)
+- Improve error handling with detailed messages
+- Add comprehensive tests for XmlWriter
+- Add validation tests for JsonParser
+
+Fixes OutOfMemoryError for large files (GB+)
+

@@ -1,15 +1,20 @@
 package com.orders.statistics.parser;
 
-import com.orders.statistics.model.Order;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.io.TempDir;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.LocalDate;
 import java.util.List;
-import static org.junit.jupiter.api.Assertions.*;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
+
+import com.orders.statistics.model.Order;
 
 class JsonParserTest {
     
@@ -99,6 +104,109 @@ class JsonParserTest {
         
         IOException thrown = assertThrows(IOException.class, () -> parser.parseFile(file));
         assertNotNull(thrown);
+    }
+    
+    //TEST VALIDATION - MISSING ID
+    @Test
+    void testParseOrderWithMissingId() throws IOException {
+        String json = """
+            {
+              "client_id": "CLI001",
+              "order_date": "2025-01-15",
+              "status": "completed",
+              "categories": "Electronics",
+              "amount": 1500.50,
+              "payment_method": "credit_card"
+            }
+            """;
+        
+        Path file = tempDir.resolve("no_id.json");
+        Files.writeString(file, json);
+        
+        IOException thrown = assertThrows(IOException.class, () -> parser.parseFile(file));
+        assertTrue(thrown.getMessage().contains("missing or empty ID"));
+    }
+    
+    //TEST VALIDATION - EMPTY ID
+    @Test
+    void testParseOrderWithEmptyId() throws IOException {
+        String json = """
+            {
+              "id": "",
+              "client_id": "CLI001",
+              "order_date": "2025-01-15",
+              "status": "completed",
+              "categories": "Electronics",
+              "amount": 1500.50,
+              "payment_method": "credit_card"
+            }
+            """;
+        
+        Path file = tempDir.resolve("empty_id.json");
+        Files.writeString(file, json);
+        
+        IOException thrown = assertThrows(IOException.class, () -> parser.parseFile(file));
+        assertTrue(thrown.getMessage().contains("missing or empty ID"));
+    }
+    
+    //TEST VALIDATION - NULL ID
+    @Test
+    void testParseOrderWithNullId() throws IOException {
+        String json = """
+            {
+              "id": null,
+              "client_id": "CLI001",
+              "order_date": "2025-01-15",
+              "status": "completed",
+              "categories": "Electronics",
+              "amount": 1500.50,
+              "payment_method": "credit_card"
+            }
+            """;
+        
+        Path file = tempDir.resolve("null_id.json");
+        Files.writeString(file, json);
+        
+        IOException thrown = assertThrows(IOException.class, () -> parser.parseFile(file));
+        assertTrue(thrown.getMessage().contains("missing or empty ID"));
+    }
+    
+    //TEST FILE NOT EXISTS
+    @Test
+    void testParseNonExistentFile() {
+        Path file = tempDir.resolve("nonexistent.json");
+        
+        IOException thrown = assertThrows(IOException.class, () -> parser.parseFile(file));
+        assertTrue(thrown.getMessage().contains("does not exist"));
+    }
+    
+    //TEST LARGE ARRAY (streaming capability)
+    @Test
+    void testParseLargeArray() throws IOException {
+        StringBuilder json = new StringBuilder("[\n");
+        for (int i = 1; i <= 1000; i++) {
+            if (i > 1) json.append(",\n");
+            json.append(String.format("""
+                {
+                  "id": "ORD%04d",
+                  "client_id": "CLI%04d",
+                  "order_date": "2025-01-15",
+                  "status": "completed",
+                  "categories": "Electronics",
+                  "amount": %d.50,
+                  "payment_method": "credit_card"
+                }""", i, i, i));
+        }
+        json.append("\n]");
+        
+        Path file = tempDir.resolve("large.json");
+        Files.writeString(file, json.toString());
+        
+        List<Order> orders = parser.parseFile(file);
+        
+        assertEquals(1000, orders.size());
+        assertEquals("ORD0001", orders.get(0).getId());
+        assertEquals("ORD1000", orders.get(999).getId());
     }
 }
 
